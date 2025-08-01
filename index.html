@@ -7,64 +7,58 @@
    <link rel="stylesheet" href="output.css" >
 </head>
 <body>
-    <div>
-      <!--Main container-->
-
-    <div class="flex  flex-col border-2 border-red-500 mb-10 relative  left-10 w-[30%] m-auto
-     shadow-lg shadow-red-950 rounded text-blue-900">
-      <!--for heading-->
-
-      <h1 class="text-center  font-bold">Our prising plans</h1>
-      <p class="text-center">Choose the plan that suits you best </p>
-
-    </div>
-
-    <div  class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-      <!--for small containers-->
-
-      <div  class="border-2 px-6 border-blue-950 mx-10 shadow-md shadow-red-600  
-        transition-all duration-200 hover:bg-blue-800 rounded-lg">
-         <h3 class="text-blue-600 text-center">Basic</h3>
-         <p>$19/month</p>
-         <ul >
-            <li>✔ 5 Projects</li>
-            <li>✔ 10Gb Storage</li>
-            <li>✔ Email Support</li>
-         </ul>
-
-         <button class="bg-blue-700 rounded-md px-2  transition-all duration-200 hover:bg-blue-900 mb-4 mt-6">Choose Plan</button>
-      </div>
-      <!--second card-->
       
-      <div  class="border-2 transition-all duration-200 hover:bg-blue-800 px-6 border-blue-950 shadow-md shadow-red-600 rounded-lg">
-         <h3 class="text-blue-600 text-center">pro</h3>
-         <p>$49/month</p>
-         <ul >
-            <li>✔ 25 Projects</li>
-            <li>✔ 100Gb Storage</li>
-            <li>✔ priority Support</li>
-         </ul>
+<div class="flex justify-center items-center">
 
-         <button class="bg-blue-700 rounded-md px-2  mb-4 mt-6  
-           transition-all duration-200 hover:bg-blue-900">Choose Plan</button>
-      </div>
-     <!--Third card-->
-      
-      <div  class="border-2  transition-all duration-200 hover:bg-blue-800 px-6 border-blue-950 mx-10 shadow-md shadow-red-600 rounded-lg">
-         <h3 class="text-blue-600 text-center">Enterprise</h3>
-         <p>$99/month</p>
-         <ul >
-           <li>✔ 5 Unlimited Projects</li>
-            <li>✔ 1 TB Storage</li>
-            <li>✔24/7 Support</li>
-         </ul>
 
-         <button class="bg-blue-700    transition-all duration-200 hover:bg-blue-900 rounded-md px-2  mb-4 mt-6">Choose Plan</button>
-      </div>
+<div class="bg-slate-50 shadow-lg shadow-blue-800 max-w-48 pl-10 pr-10 pt-10 pb-10 rounded-l relative top-[200px]">
+   <!--Product card-->
 
-    </div>
+   <img  src="" alt="Product img" > 
+   <h2 class="font-bold">Smart Headphone</h2>
+   <p class="pt-4 pb-4">High-quality wireless headphones with noise cancellation.</p>
+   <p class="text-green-600">₹5,999</p>
+   <button id="viewBtn" class="pt-1 relative top-10  mb-4 bg-blue-600 transition-all duration-200 hover:bg-blue-900 
+     px-10 rounded-md pb-6">View Details</button>
 
-    </div>
+</div>
+ <div  id="modal"  class="z-50  hidden max-w-[300px] px-4 text-left  rounded  border-2 border-blue-700 shadow-lg shadow-red-600">   <!--modal-->
+   <button id="closeBtn" class="float-right">&times;</button>
+  <h2 class="font-bold">Smart Headphones</h2>
+  <img class="mb-6" alt="Product Full Image"   >
+
+  <p class="mb-6">Experience immersive sound with Bluetooth 5.0, 30hr battery life, and active noise cancellation</p>
+  <p class="text-green-500 font-bold">₹5,999</p>
+  <button  id="buyNow" class="bg-green-500 rounded transition-all duration-200
+    hover:bg-green-600 mb-4 ">Buy Now</button>
+</div>
+
+</div>
+
+<script>
+     
+   const modal = document.getElementById('modal')
+   const viewBtn = document.getElementById('viewBtn')
+   const closeBtn = document.getElementById('closeBtn')
+
+   viewBtn.addEventListener('click', ()=>{
+      modal.classList.remove('hidden')
+      modal.classList.add('block')
+   })
+     
+   closeBtn.addEventListener('click', ()=>{
+      modal.classList.remove('block');
+      modal.classList.add("hidden")
+   })
+
+   const buyNow = document.getElementById("buyNow")
+
+   buyNow.addEventListener('click', ()=>{
+      alert("you successfully bought this product")
+   })
+
+
+</script>
 </body>
 
 </html>
